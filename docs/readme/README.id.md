@@ -93,7 +93,7 @@ File di halaman ini belum memiliki sertifikat pengembang berbayar, sehingga pera
 Lebih suka menggunakan baris perintah (*command line*), atau ingin melihat bagaimana sistem ini memulihkan tugas? Proses ini hanya memakan waktu dua menit. Kamu membutuhkan [Dart](https://dart.dev/get-dart) 3.8 atau lebih baru, tanpa perlu mengunduh model AI.
 
 ```bash
-git clone [https://github.com/zamansheikh/smolflock.git](https://github.com/zamansheikh/smolflock.git)
+git clone https://github.com/zamansheikh/smolflock.git
 cd smolflock
 dart pub get
 dart run smolflock demo
